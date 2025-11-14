@@ -1,0 +1,18 @@
+{
+  "matieres": [
+    {
+      "nom": "Info 242 - python",
+      "professeur": "Mr Rochel",
+      "salle": "06",
+      "couleur": "#2c5a18"
+    }
+  ],
+  "evenements": [
+    {
+      "matiere_nom": "Info 242 - python",
+      "date_debut": "2025-11-28T10:00:00",
+      "date_fin": "2025-11-28T12:00:00",
+      "description": ""
+    }
+  ]
+}

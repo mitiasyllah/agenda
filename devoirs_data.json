@@ -1,0 +1,30 @@
+[
+  {
+    "titre": "Coder",
+    "description": "ezrvrvrv",
+    "matiere": {
+      "nom": "Python",
+      "professeur": "Rochel",
+      "salle": "salle 7",
+      "couleur": "#3498db"
+    },
+    "date_publication": "2025-11-14T08:00:00",
+    "date_limite": "2025-11-21T23:59:00",
+    "fichier_consigne_path": "devoirs_consignes\\0_stats.txt",
+    "created_by": "Rochel",
+    "created_at": "2025-11-14T14:29:54.159107",
+    "rendus": [
+      {
+        "username": "mirado11",
+        "fichier_path": "devoirs_rendus\\devoir_0\\mirado11_2 SommeAvecFonction.c",
+        "commentaire": "",
+        "timestamp": "2025-11-14T14:31:36.379760",
+        "note": null,
+        "commentaire_prof": "",
+        "date_correction": null
+      }
+    ],
+    "points_max": 20,
+    "visible": true
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "matieres": [
+    {
+      "nom": "Python",
+      "professeur": "Rochel",
+      "salle": "salle 7",
+      "couleur": "#3498db"
+    }
+  ],
+  "evenements": [
+    {
+      "matiere": {
+        "nom": "Python",
+        "professeur": "Rochel",
+        "salle": "salle 7",
+        "couleur": "#3498db"
+      },
+      "date_debut": "2025-11-15T08:00:00",
+      "date_fin": "2025-11-15T10:00:00",
+      "description": "",
+      "reponses_eleves": [
+        {
+          "username": "mirado11",
+          "statut": "j_y_vais",
+          "timestamp": "2025-11-14T13:22:42.838191"
+        }
+      ],
+      "created_by": "Rochel",
+      "created_at": "2025-11-14T12:10:16.014433"
+    },
+    {
+      "matiere": {
+        "nom": "Python",
+        "professeur": "Rochel",
+        "salle": "salle 7",
+        "couleur": "#3498db"
+      },
+      "date_debut": "2025-11-14T12:30:00",
+      "date_fin": "2025-11-14T16:00:00",
+      "description": "",
+      "reponses_eleves": [
+        {
+          "username": "mirado11",
+          "statut": "j_y_vais",
+          "timestamp": "2025-11-14T13:22:46.337018"
+        }
+      ],
+      "created_by": "Rochel",
+      "created_at": "2025-11-14T12:24:37.145557"
+    },
+    {
+      "matiere": {
+        "nom": "Python",
+        "professeur": "Rochel",
+        "salle": "salle 7",
+        "couleur": "#3498db"
+      },
+      "date_debut": "2025-11-24T08:00:00",
+      "date_fin": "2025-11-24T10:00:00",
+      "description": "brububuercbpn",
+      "reponses_eleves": [],
+      "created_by": "Rochel",
+      "created_at": "2025-11-14T13:42:51.474234"
+    }
+  ],
+  "notifications": [
+    {
+      "message": "📚 Nouvel emploi du temps: Python le 15/11/2025 à 08:00 par Rochel",
+      "type_notif": "info",
+      "destinataire": "mirado11",
+      "timestamp": "2025-11-14T12:10:16.014466",
+      "lu": true,
+      "evenement_id": "0"
+    },
+    {
+      "message": "📚 Nouvel emploi du temps: Python le 14/11/2025 à 12:30 par Rochel",
+      "type_notif": "info",
+      "destinataire": "mirado11",
+      "timestamp": "2025-11-14T12:24:37.145604",
+      "lu": true,
+      "evenement_id": "1"
+    },
+    {
+      "message": "📚 Nouvel emploi du temps: Python le 24/11/2025 à 08:00 par Rochel",
+      "type_notif": "info",
+      "destinataire": "mirado11",
+      "timestamp": "2025-11-14T13:42:51.474307",
+      "lu": true,
+      "evenement_id": "2"
+    }
+  ]
+}
